@@ -3,59 +3,73 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Resume | Spoorthi H A</title>
+<title>Resume | Your Name</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<nav>
-  <a href="index.html">Home</a>
-  <a href="resume.html">Resume</a>
-  <a href="biodata.html">Bio-data</a>
-  <button id="themeBtn">🌓 Theme</button>
-</nav>
+<div id="progress"></div>
+<header class="nav">
+  <span class="logo">YN<span>.</span></span>
+  <button id="menuBtn">☰</button>
+  <nav class="links">
+    <a href="index.html">Home</a>
+    <a href="resume.html">Resume</a>
+    <a href="biodata.html">Bio-data</a>
+    <button id="themeBtn">🌓</button>
+  </nav>
+</header>
+
 <main>
-  <section>
-    <h1>Spoorthi H A</h1>
-    <p>Career Objective: Seeking an entry-level role where I can apply my technical skills and grow professionally.</p>
+  <section class="card profile reveal">
+    <div class="ring small"><img class="avatar" src="photo.jpg" alt="Profile photo" onerror="this.src='https://ui-avatars.com/api/?name=Me&size=300'"></div>
+    <div>
+      <h1>Your Name</h1>
+      <p class="muted">Aspiring Software Developer</p>
+      <p>📧 yourname@email.com &nbsp; 📞 +91 98765 43210 &nbsp; 📍 Bengaluru, Karnataka</p>
+      <button class="btn" id="printBtn">⬇ Print / Save as PDF</button>
+    </div>
   </section>
 
-  <section>
-    <h2>Educational Qualifications</h2>
-    <table>
-      <tr><th>Course</th><th>Institution</th><th>Year</th><th>Score</th></tr>
-      <tr><td>B.Tech (CSE)</td><td>Rajeeev institue of technology, Hassan</td><td>2028</td><td>9.5 CGPA</td></tr>
-      <tr><td>Class XII</td><td>Times Hassan pu college</td><td>2024</td><td>94%</td></tr>
-      <tr><td>Class X</td><td>Government high school</td><td>2022</td><td>95%</td></tr>
-    </table>
+  <section class="card reveal">
+    <h2>🎯 Career Objective</h2>
+    <p>Seeking an entry-level role where I can apply my technical skills, learn quickly and grow professionally.</p>
   </section>
 
-  <section>
-    <h2>Technical Skills</h2>
-    HTML &amp; CSS<div class="bar"><span data-level="90"></span></div>
-    JavaScript / jQuery<div class="bar"><span data-level="75"></span></div>
-    Python<div class="bar"><span data-level="80"></span></div>
-    SQL / MySQL<div class="bar"><span data-level="70"></span></div>
+  <section class="card reveal">
+    <h2>🎓 Educational Qualifications</h2>
+    <div class="timeline">
+      <div class="item"><h3>B.Tech / BCA / MCA</h3><p class="muted">Your College, University · 2022 - 2026</p><p>CGPA: 8.5</p></div>
+      <div class="item"><h3>Class XII (PUC)</h3><p class="muted">Your School · 2022</p><p>Score: 90%</p></div>
+      <div class="item"><h3>Class X</h3><p class="muted">Your School · 2020</p><p>Score: 92%</p></div>
+    </div>
   </section>
 
-  <section>
-    <h2>Achievements</h2>
-    <ul>
-      <li>Participate inter-college coding contest in 2025 and 2026</li>
+  <section class="card reveal">
+    <h2>💻 Technical Skills</h2>
+    <div class="skill"><span>HTML &amp; CSS</span><b>90%</b></div><div class="bar"><span data-level="90"></span></div>
+    <div class="skill"><span>JavaScript / jQuery</span><b>75%</b></div><div class="bar"><span data-level="75"></span></div>
+    <div class="skill"><span>Python</span><b>80%</b></div><div class="bar"><span data-level="80"></span></div>
+    <div class="skill"><span>SQL / MySQL</span><b>70%</b></div><div class="bar"><span data-level="70"></span></div>
+  </section>
+
+  <section class="card reveal">
+    <h2>🏆 Achievements</h2>
+    <ul class="ticks">
+      <li>Winner, inter-college coding contest 2025</li>
       <li>Completed Web Development certification</li>
-      <li>Completed python certificate
-      <li>completed infosys springboard certificate</li>
+      <li>First rank in department, Semester 4</li>
     </ul>
   </section>
 
-  <section>
-    <h2>Contact Information</h2>
-    <p>📧 spoorthiha8431@email.com<br>
-    📞 +91 8317451853<br>
-    📍 Hassan, Karnataka<br>
-    🔗 <a href="https://linkedin.com/in/Spoorthi H A">LinkedIn</a> | <a href="https://github.com/spoorthi884">GitHub</a></p>
+  <section class="card reveal">
+    <h2>📬 Contact Information</h2>
+    <p>📧 yourname@email.com<br>📞 +91 98765 43210<br>📍 Bengaluru, Karnataka</p>
+    <a class="btn" href="https://linkedin.com/in/yourname">LinkedIn</a>
+    <a class="btn ghost" href="https://github.com/spoorthi884">GitHub</a>
   </section>
 </main>
-<footer>&copy; 2026 Spoorthi H A</footer>
+<footer>&copy; 2026 Your Name · Built with HTML, CSS &amp; jQuery</footer>
+<button id="topBtn">↑</button>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
 <script src="script.js"></script>
 </body>
